@@ -1,0 +1,112 @@
+{
+  "description": "Sample Salesforce CRM dataset for SQL analysis. Mirrors core Salesforce standard objects: Accounts, Contacts, Opportunities, and Activities.",
+      "accounts": [
+    { "account_id": "A001", "account_name": "Pacific Retail Group", "industry": "Retail", "account_owner": "Sarah Chen", "phone": "+1-555-0101", "country": "US", "created_date": "2022-01-10" },
+{ "account_id": "A002", "account_name": "NovaTech Solutions", "industry": "Technology", "account_owner": "James Reyes", "phone": "+1-555-0202", "country": "US", "created_date": "2022-03-15" },
+{ "account_id": "A003", "account_name": "Coastal Foods Inc.", "industry": "Food & Beverage", "account_owner": "Sarah Chen", "phone": "+1-555-0303", "country": "US", "created_date": "2022-06-20" },
+{ "account_id": "A004", "account_name": "Summit Logistics", "industry": "Logistics", "account_owner": "Maria Santos", "phone": "+1-555-0404", "country": "US", "created_date": "2023-01-05" },
+{ "account_id": "A005", "account_name": "BlueSky Media", "industry": "Media & Advertising", "account_owner": "James Reyes", "phone": "+1-555-0505", "country": "US", "created_date": "2023-04-12" }
+  ],
+  "contacts": [
+  { "contact_id": "CON001", "account_id": "A001", "first_name": "David", "last_name": "Lim", "title": "VP of Operations", "email": "d.lim@pacificretail.com", "phone": "+1-555-1001" },
+{ "contact_id": "CON002", "account_id": "A002", "first_name": "Rachel", "last_name": "Moore", "title": "CTO", "email": "r.moore@novatech.com", "phone": "+1-555-1002" },
+{ "contact_id": "CON003", "account_id": "A003", "first_name": "Carlos", "last_name": "Vega", "title": "Director of Procurement", "email": "c.vega@coastalfoods.com", "phone": "+1-555-1003" },
+{ "contact_id": "CON004", "account_id": "A004", "first_name": "Helen", "last_name": "Park", "title": "Head of Supply Chain", "email": "h.park@summitlogistics.com", "phone": "+1-555-1004" },
+{ "contact_id": "CON005", "account_id": "A005", "first_name": "Tom", "last_name": "Wheeler", "title": "Marketing Director", "email": "t.wheeler@bluesky.com", "phone": "+1-555-1005" }
+  ],
+  "opportunities": [
+  {
+        "opportunity_id": "OPP001",
+        "opportunity_name": "Pacific Retail - CRM Implementation",
+        "account_id": "A001",
+        "account_name": "Pacific Retail Group",
+        "owner_name": "Sarah Chen",
+        "stage": "Closed Won",
+        "amount": 45000,
+        "quota": 50000,
+        "close_date": "2025-03-15",
+        "created_date": "2024-11-01",
+        "is_deleted": false,
+        "opportunity_type": "New Business"
+  },
+{
+      "opportunity_id": "OPP002",
+              "opportunity_name": "NovaTech - Data Dashboard Suite",
+              "account_id": "A002",
+              "account_name": "NovaTech Solutions",
+              "owner_name": "James Reyes",
+              "stage": "Proposal Sent",
+              "amount": 78000,
+              "quota": 60000,
+              "close_date": "2026-08-30",
+              "created_date": "2026-03-10",
+              "is_deleted": false,
+              "opportunity_type": "New Business"
+        },
+{
+      "opportunity_id": "OPP003",
+              "opportunity_name": "Coastal Foods - Annual Renewal",
+              "account_id": "A003",
+              "account_name": "Coastal Foods Inc.",
+              "owner_name": "Sarah Chen",
+              "stage": "Negotiation",
+              "amount": 22000,
+              "quota": 50000,
+              "close_date": "2026-07-15",
+              "created_date": "2026-05-01",
+              "is_deleted": false,
+              "opportunity_type": "Renewal"
+        },
+{
+      "opportunity_id": "OPP004",
+              "opportunity_name": "Summit Logistics - Fleet Tracking Add-on",
+              "account_id": "A004",
+              "account_name": "Summit Logistics",
+              "owner_name": "Maria Santos",
+              "stage": "Qualification",
+              "amount": 15000,
+              "quota": 40000,
+              "close_date": "2026-09-30",
+              "created_date": "2026-06-01",
+              "is_deleted": false,
+              "opportunity_type": "Upsell"
+        },
+{
+      "opportunity_id": "OPP005",
+              "opportunity_name": "BlueSky Media - Campaign Analytics",
+              "account_id": "A005",
+              "account_name": "BlueSky Media",
+              "owner_name": "James Reyes",
+              "stage": "Closed Lost",
+              "amount": 32000,
+              "quota": 60000,
+              "close_date": "2026-04-30",
+              "created_date": "2026-01-15",
+              "is_deleted": false,
+              "opportunity_type": "New Business"
+        },
+{
+      "opportunity_id": "OPP006",
+              "opportunity_name": "Pacific Retail - Expansion License",
+              "account_id": "A001",
+              "account_name": "Pacific Retail Group",
+              "owner_name": "Sarah Chen",
+              "stage": "Needs Analysis",
+              "amount": 60000,
+              "quota": 50000,
+              "close_date": "2026-10-31",
+              "created_date": "2026-05-20",
+              "is_deleted": false,
+              "opportunity_type": "Upsell"
+        }
+  ],
+  "activities": [
+    { "activity_id": "ACT001", "opportunity_id": "OPP001", "activity_type": "Call", "subject": "Kickoff call - CRM implementation", "activity_date": "2024-11-05", "owner_name": "Sarah Chen", "status": "Completed" },
+    { "activity_id": "ACT002", "opportunity_id": "OPP001", "activity_type": "Email", "subject": "Proposal sent - Phase 1", "activity_date": "2024-12-01", "owner_name": "Sarah Chen", "status": "Completed" },
+    { "activity_id": "ACT003", "opportunity_id": "OPP002", "activity_type": "Meeting", "subject": "Discovery session - dashboard requirements", "activity_date": "2026-03-15", "owner_name": "James Reyes", "status": "Completed" },
+    { "activity_id": "ACT004", "opportunity_id": "OPP002", "activity_type": "Call", "subject": "Follow-up on proposal feedback", "activity_date": "2026-04-02", "owner_name": "James Reyes", "status": "Completed" },
+    { "activity_id": "ACT005", "opportunity_id": "OPP003", "activity_type": "Email", "subject": "Renewal terms overview sent", "activity_date": "2026-05-10", "owner_name": "Sarah Chen", "status": "Completed" },
+    { "activity_id": "ACT006", "opportunity_id": "OPP004", "activity_type": "Call", "subject": "Initial discovery call", "activity_date": "2026-06-05", "owner_name": "Maria Santos", "status": "Completed" },
+    { "activity_id": "ACT007", "opportunity_id": "OPP006", "activity_type": "Meeting", "subject": "Needs analysis session", "activity_date": "2026-05-25", "owner_name": "Sarah Chen", "status": "Completed" }
+  ]
+    }
